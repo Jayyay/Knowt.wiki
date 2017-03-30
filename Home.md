@@ -29,8 +29,4 @@ To run the project on your local machine, run
 
 `bin/www`
 
-in the KipsWarehouse directory. This will start the application at [localhost:8080](http://localhost:8080).
-
-To add a new feature please create a new branch from development with the title of that feature as the branch title. Then make your changes on that branch, code review the changes using Phabricator, and then make a pull request to the development branch. Wait for the Travis CI build to pass and you see the status update as shown below.
-
-![BuildPassed](https://s3-us-west-1.amazonaws.com/buie-public/BuildPassed.jpg)
+in the Knowt directory. This will start the application at [localhost:8080](http://localhost:8080).
