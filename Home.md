@@ -2,7 +2,8 @@
 
 [Knowt](http://192.241.134.206)
 
-##Development
+## Development
+
 ### Bottom-line 
 1. Run `npm install` after pull.
 2. Run `webpack --progress --colors --watch` in one terminal, wait for it to finish and keep the process running. 3. Run `bin/www` in another terminal to start the local server at localhost:8080.
