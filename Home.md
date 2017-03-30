@@ -6,7 +6,8 @@
 
 ### Bottom-line 
 1. Run `npm install` after pull.
-2. Run `webpack --progress --colors --watch` in one terminal, wait for it to finish and keep the process running. 3. Run `bin/www` in another terminal to start the local server at localhost:8080.
+2. Run `webpack --progress --colors --watch` in one terminal, wait for it to finish and keep the process running.  
+3. Run `bin/www` in another terminal to start the local server at localhost:8080.
 
 ### Details
 We use Git (hosted on GitHub) to manage source code for this project. 
