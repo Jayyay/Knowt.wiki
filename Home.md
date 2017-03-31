@@ -1,6 +1,6 @@
 # Welcome to the Knowt wiki!
 
-[Knowt](http://192.241.134.206)
+[Knowt](http://67.205.162.151)
 
 ## Development
 
